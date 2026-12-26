@@ -262,6 +262,16 @@ This project intentionally keeps the visual system narrow:
 
 That constraint keeps outputs consistent and polished across different architecture topics.
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Flanshu-animated-architecture-diagram&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-animated-architecture-diagram&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-animated-architecture-diagram&amp;type=date&amp;legend=top-left" />
+    <img alt="Star History for cclank/lanshu-animated-architecture-diagram" src="https://api.star-history.com/chart?repos=cclank/lanshu-animated-architecture-diagram&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ## License
 
 MIT
